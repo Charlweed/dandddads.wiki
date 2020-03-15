@@ -44,6 +44,6 @@ Finally, you are ready to push whatever branches to upstream. For your master br
 
 `git push upstream master`
 
-Four your personal branch:
+For your personal branch:
 
 `git push --force-with-lease upstream charlweed_refresher`
