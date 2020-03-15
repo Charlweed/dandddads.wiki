@@ -41,6 +41,9 @@ Then, you merge your personal branch.
 There should not be any conflicts, because you already merged master into your personal branch, now you are changing master to reflect you personal branch. 
 
 Finally, you are ready to push whatever branches to upstream. For your master branch, type
+
 `git push upstream master`
+
 Four your personal branch:
+
 `git push --force-with-lease upstream charlweed_refresher`
